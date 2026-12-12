@@ -1,0 +1,13 @@
+algorithm,min_support,seconds,peak_mb,itemsets,rules
+Apriori,0.2,0.01,0.1,0,0
+FP-Growth,0.2,0.16,25.8,0,0
+Apriori,0.15,0.0,0.1,0,0
+FP-Growth,0.15,0.16,25.7,0,0
+Apriori,0.1,0.0,0.1,0,0
+FP-Growth,0.1,0.16,25.7,0,0
+Apriori,0.05,0.01,3.3,21,0
+FP-Growth,0.05,0.2,25.7,21,0
+Apriori,0.03,0.04,25.6,61,6
+FP-Growth,0.03,0.59,25.7,61,6
+Apriori,0.02,0.24,184.5,243,192
+FP-Growth,0.02,9.65,25.8,243,192
