@@ -1,0 +1,537 @@
+{
+  "size": "1M",
+  "cores_used": 4,
+  "cores_visible": 4,
+  "driver_memory": "10g",
+  "spark_version": "3.5.3",
+  "python_version": "3.13.18",
+  "baskets": 19801,
+  "chosen_min_support": 0.002,
+  "min_confidence": 0.3,
+  "min_lift": 1.0,
+  "rules_kept_for_recs": 31659,
+  "rules_cut": 0,
+  "max_rules_for_recs": 300000,
+  "sweep": [
+    {
+      "size": "1M",
+      "cores": 4,
+      "min_support": 0.2,
+      "min_confidence": 0.3,
+      "baskets": 19801,
+      "frequent_itemsets": 0,
+      "rules": 0,
+      "fits_rule_cap": true,
+      "runs_total_s": [
+        2.77
+      ],
+      "median_total_s": 2.77,
+      "median_fit_s": 2.34,
+      "median_rules_s": 0.42
+    },
+    {
+      "size": "1M",
+      "cores": 4,
+      "min_support": 0.15,
+      "min_confidence": 0.3,
+      "baskets": 19801,
+      "frequent_itemsets": 0,
+      "rules": 0,
+      "fits_rule_cap": true,
+      "runs_total_s": [
+        1.1
+      ],
+      "median_total_s": 1.1,
+      "median_fit_s": 0.83,
+      "median_rules_s": 0.27
+    },
+    {
+      "size": "1M",
+      "cores": 4,
+      "min_support": 0.1,
+      "min_confidence": 0.3,
+      "baskets": 19801,
+      "frequent_itemsets": 0,
+      "rules": 0,
+      "fits_rule_cap": true,
+      "runs_total_s": [
+        0.9
+      ],
+      "median_total_s": 0.9,
+      "median_fit_s": 0.67,
+      "median_rules_s": 0.24
+    },
+    {
+      "size": "1M",
+      "cores": 4,
+      "min_support": 0.05,
+      "min_confidence": 0.3,
+      "baskets": 19801,
+      "frequent_itemsets": 0,
+      "rules": 0,
+      "fits_rule_cap": true,
+      "runs_total_s": [
+        0.77
+      ],
+      "median_total_s": 0.77,
+      "median_fit_s": 0.56,
+      "median_rules_s": 0.21
+    },
+    {
+      "size": "1M",
+      "cores": 4,
+      "min_support": 0.01,
+      "min_confidence": 0.3,
+      "baskets": 19801,
+      "frequent_itemsets": 46,
+      "rules": 0,
+      "fits_rule_cap": true,
+      "runs_total_s": [
+        2.37
+      ],
+      "median_total_s": 2.37,
+      "median_fit_s": 2.09,
+      "median_rules_s": 0.28
+    },
+    {
+      "size": "1M",
+      "cores": 4,
+      "min_support": 0.005,
+      "min_confidence": 0.3,
+      "baskets": 19801,
+      "frequent_itemsets": 311,
+      "rules": 185,
+      "fits_rule_cap": true,
+      "runs_total_s": [
+        1.66
+      ],
+      "median_total_s": 1.66,
+      "median_fit_s": 1.16,
+      "median_rules_s": 0.5
+    },
+    {
+      "size": "1M",
+      "cores": 4,
+      "min_support": 0.002,
+      "min_confidence": 0.3,
+      "baskets": 19801,
+      "frequent_itemsets": 8924,
+      "rules": 31659,
+      "fits_rule_cap": true,
+      "runs_total_s": [
+        4.3
+      ],
+      "median_total_s": 4.3,
+      "median_fit_s": 2.39,
+      "median_rules_s": 1.91
+    },
+    {
+      "size": "1M",
+      "cores": 4,
+      "min_support": 0.001,
+      "min_confidence": 0.3,
+      "baskets": 19801,
+      "frequent_itemsets": 156754,
+      "rules": 903935,
+      "fits_rule_cap": false,
+      "runs_total_s": [
+        11.68
+      ],
+      "median_total_s": 11.68,
+      "median_fit_s": 3.85,
+      "median_rules_s": 7.83
+    }
+  ],
+  "apriori_sample": {
+    "baskets": 5145,
+    "items": 200
+  },
+  "eval": [
+    {
+      "size": "1M",
+      "group": "Warm users (6+ training ratings)",
+      "k_revealed": "all",
+      "method": "Popular",
+      "users": 3000,
+      "precision@10": 0.08023,
+      "recall@10": 0.02563,
+      "ndcg@10": 0.09432,
+      "rules_fire_pct": 76.9,
+      "ndcg_diff_vs_popular": NaN,
+      "ci95_low": NaN,
+      "ci95_high": NaN
+    },
+    {
+      "size": "1M",
+      "group": "Warm users (6+ training ratings)",
+      "k_revealed": "all",
+      "method": "Rules (no fallback)",
+      "users": 3000,
+      "precision@10": 0.02187,
+      "recall@10": 0.00813,
+      "ndcg@10": 0.02677,
+      "rules_fire_pct": 76.9,
+      "ndcg_diff_vs_popular": NaN,
+      "ci95_low": NaN,
+      "ci95_high": NaN
+    },
+    {
+      "size": "1M",
+      "group": "Warm users (6+ training ratings)",
+      "k_revealed": "all",
+      "method": "Rules + popular fallback",
+      "users": 3000,
+      "precision@10": 0.05143,
+      "recall@10": 0.01731,
+      "ndcg@10": 0.05776,
+      "rules_fire_pct": 76.9,
+      "ndcg_diff_vs_popular": -0.03657,
+      "ci95_low": -0.04079,
+      "ci95_high": -0.03219
+    },
+    {
+      "size": "1M",
+      "group": "Simulated cold start (new users)",
+      "k_revealed": 1,
+      "method": "Popular",
+      "users": 3000,
+      "precision@10": 0.29293,
+      "recall@10": 0.05314,
+      "ndcg@10": 0.31726,
+      "rules_fire_pct": 63.73333,
+      "ndcg_diff_vs_popular": NaN,
+      "ci95_low": NaN,
+      "ci95_high": NaN
+    },
+    {
+      "size": "1M",
+      "group": "Simulated cold start (new users)",
+      "k_revealed": 1,
+      "method": "Rules (no fallback)",
+      "users": 3000,
+      "precision@10": 0.04977,
+      "recall@10": 0.01022,
+      "ndcg@10": 0.09381,
+      "rules_fire_pct": 63.73333,
+      "ndcg_diff_vs_popular": NaN,
+      "ci95_low": NaN,
+      "ci95_high": NaN
+    },
+    {
+      "size": "1M",
+      "group": "Simulated cold start (new users)",
+      "k_revealed": 1,
+      "method": "Rules + popular fallback",
+      "users": 3000,
+      "precision@10": 0.30583,
+      "recall@10": 0.05693,
+      "ndcg@10": 0.33839,
+      "rules_fire_pct": 63.73333,
+      "ndcg_diff_vs_popular": 0.02114,
+      "ci95_low": 0.01795,
+      "ci95_high": 0.02438
+    },
+    {
+      "size": "1M",
+      "group": "Simulated cold start (new users)",
+      "k_revealed": 2,
+      "method": "Popular",
+      "users": 3000,
+      "precision@10": 0.27777,
+      "recall@10": 0.05042,
+      "ndcg@10": 0.3024,
+      "rules_fire_pct": 75.96667,
+      "ndcg_diff_vs_popular": NaN,
+      "ci95_low": NaN,
+      "ci95_high": NaN
+    },
+    {
+      "size": "1M",
+      "group": "Simulated cold start (new users)",
+      "k_revealed": 2,
+      "method": "Rules (no fallback)",
+      "users": 3000,
+      "precision@10": 0.10863,
+      "recall@10": 0.02307,
+      "ndcg@10": 0.16142,
+      "rules_fire_pct": 75.96667,
+      "ndcg_diff_vs_popular": NaN,
+      "ci95_low": NaN,
+      "ci95_high": NaN
+    },
+    {
+      "size": "1M",
+      "group": "Simulated cold start (new users)",
+      "k_revealed": 2,
+      "method": "Rules + popular fallback",
+      "users": 3000,
+      "precision@10": 0.29953,
+      "recall@10": 0.05711,
+      "ndcg@10": 0.33024,
+      "rules_fire_pct": 75.96667,
+      "ndcg_diff_vs_popular": 0.02784,
+      "ci95_low": 0.02307,
+      "ci95_high": 0.03285
+    },
+    {
+      "size": "1M",
+      "group": "Simulated cold start (new users)",
+      "k_revealed": 3,
+      "method": "Popular",
+      "users": 3000,
+      "precision@10": 0.26553,
+      "recall@10": 0.04832,
+      "ndcg@10": 0.28938,
+      "rules_fire_pct": 80.73333,
+      "ndcg_diff_vs_popular": NaN,
+      "ci95_low": NaN,
+      "ci95_high": NaN
+    },
+    {
+      "size": "1M",
+      "group": "Simulated cold start (new users)",
+      "k_revealed": 3,
+      "method": "Rules (no fallback)",
+      "users": 3000,
+      "precision@10": 0.12413,
+      "recall@10": 0.02612,
+      "ndcg@10": 0.174,
+      "rules_fire_pct": 80.73333,
+      "ndcg_diff_vs_popular": NaN,
+      "ci95_low": NaN,
+      "ci95_high": NaN
+    },
+    {
+      "size": "1M",
+      "group": "Simulated cold start (new users)",
+      "k_revealed": 3,
+      "method": "Rules + popular fallback",
+      "users": 3000,
+      "precision@10": 0.27887,
+      "recall@10": 0.05351,
+      "ndcg@10": 0.30776,
+      "rules_fire_pct": 80.73333,
+      "ndcg_diff_vs_popular": 0.01838,
+      "ci95_low": 0.01335,
+      "ci95_high": 0.02377
+    },
+    {
+      "size": "1M",
+      "group": "Simulated cold start (new users)",
+      "k_revealed": 5,
+      "method": "Popular",
+      "users": 3000,
+      "precision@10": 0.2437,
+      "recall@10": 0.0445,
+      "ndcg@10": 0.268,
+      "rules_fire_pct": 84.76667,
+      "ndcg_diff_vs_popular": NaN,
+      "ci95_low": NaN,
+      "ci95_high": NaN
+    },
+    {
+      "size": "1M",
+      "group": "Simulated cold start (new users)",
+      "k_revealed": 5,
+      "method": "Rules (no fallback)",
+      "users": 3000,
+      "precision@10": 0.13637,
+      "recall@10": 0.02732,
+      "ndcg@10": 0.17636,
+      "rules_fire_pct": 84.76667,
+      "ndcg_diff_vs_popular": NaN,
+      "ci95_low": NaN,
+      "ci95_high": NaN
+    },
+    {
+      "size": "1M",
+      "group": "Simulated cold start (new users)",
+      "k_revealed": 5,
+      "method": "Rules + popular fallback",
+      "users": 3000,
+      "precision@10": 0.2473,
+      "recall@10": 0.04742,
+      "ndcg@10": 0.27062,
+      "rules_fire_pct": 84.76667,
+      "ndcg_diff_vs_popular": 0.00262,
+      "ci95_low": -0.00296,
+      "ci95_high": 0.00854
+    },
+    {
+      "size": "1M",
+      "group": "Simulated cold start (new users)",
+      "k_revealed": 10,
+      "method": "Popular",
+      "users": 3000,
+      "precision@10": 0.2122,
+      "recall@10": 0.03989,
+      "ndcg@10": 0.23349,
+      "rules_fire_pct": 89.63333,
+      "ndcg_diff_vs_popular": NaN,
+      "ci95_low": NaN,
+      "ci95_high": NaN
+    },
+    {
+      "size": "1M",
+      "group": "Simulated cold start (new users)",
+      "k_revealed": 10,
+      "method": "Rules (no fallback)",
+      "users": 3000,
+      "precision@10": 0.12267,
+      "recall@10": 0.02514,
+      "ndcg@10": 0.14808,
+      "rules_fire_pct": 89.63333,
+      "ndcg_diff_vs_popular": NaN,
+      "ci95_low": NaN,
+      "ci95_high": NaN
+    },
+    {
+      "size": "1M",
+      "group": "Simulated cold start (new users)",
+      "k_revealed": 10,
+      "method": "Rules + popular fallback",
+      "users": 3000,
+      "precision@10": 0.19077,
+      "recall@10": 0.03751,
+      "ndcg@10": 0.20574,
+      "rules_fire_pct": 89.63333,
+      "ndcg_diff_vs_popular": -0.02775,
+      "ci95_low": -0.03381,
+      "ci95_high": -0.02085
+    }
+  ],
+  "apriori_vs_fpgrowth": [
+    {
+      "algorithm": "Apriori",
+      "min_support": 0.2,
+      "seconds": 0.01,
+      "peak_mb": 0.1,
+      "itemsets": 0,
+      "rules": 0
+    },
+    {
+      "algorithm": "FP-Growth",
+      "min_support": 0.2,
+      "seconds": 0.23,
+      "peak_mb": 25.8,
+      "itemsets": 0,
+      "rules": 0
+    },
+    {
+      "algorithm": "Apriori",
+      "min_support": 0.15,
+      "seconds": 0.01,
+      "peak_mb": 0.1,
+      "itemsets": 0,
+      "rules": 0
+    },
+    {
+      "algorithm": "FP-Growth",
+      "min_support": 0.15,
+      "seconds": 0.22,
+      "peak_mb": 25.7,
+      "itemsets": 0,
+      "rules": 0
+    },
+    {
+      "algorithm": "Apriori",
+      "min_support": 0.1,
+      "seconds": 0.01,
+      "peak_mb": 0.1,
+      "itemsets": 0,
+      "rules": 0
+    },
+    {
+      "algorithm": "FP-Growth",
+      "min_support": 0.1,
+      "seconds": 0.22,
+      "peak_mb": 25.7,
+      "itemsets": 0,
+      "rules": 0
+    },
+    {
+      "algorithm": "Apriori",
+      "min_support": 0.05,
+      "seconds": 0.02,
+      "peak_mb": 3.3,
+      "itemsets": 21,
+      "rules": 0
+    },
+    {
+      "algorithm": "FP-Growth",
+      "min_support": 0.05,
+      "seconds": 0.27,
+      "peak_mb": 25.7,
+      "itemsets": 21,
+      "rules": 0
+    },
+    {
+      "algorithm": "Apriori",
+      "min_support": 0.03,
+      "seconds": 0.05,
+      "peak_mb": 25.6,
+      "itemsets": 61,
+      "rules": 6
+    },
+    {
+      "algorithm": "FP-Growth",
+      "min_support": 0.03,
+      "seconds": 0.82,
+      "peak_mb": 25.7,
+      "itemsets": 61,
+      "rules": 6
+    },
+    {
+      "algorithm": "Apriori",
+      "min_support": 0.02,
+      "seconds": 0.34,
+      "peak_mb": 184.5,
+      "itemsets": 243,
+      "rules": 192
+    },
+    {
+      "algorithm": "FP-Growth",
+      "min_support": 0.02,
+      "seconds": 13.52,
+      "peak_mb": 25.8,
+      "itemsets": 243,
+      "rules": 192
+    }
+  ],
+  "settings": {
+    "K": 10,
+    "relevant_min_rating": 4.0,
+    "warm_min_train": 6,
+    "cold_k_values": [
+      1,
+      2,
+      3,
+      5,
+      10
+    ],
+    "n_eval_users": 3000,
+    "max_known": 100,
+    "min_supports": [
+      0.2,
+      0.15,
+      0.1,
+      0.05,
+      0.01,
+      0.005,
+      0.002,
+      0.001
+    ],
+    "apriori_supports": [
+      0.2,
+      0.15,
+      0.1,
+      0.05,
+      0.03,
+      0.02
+    ],
+    "apriori_baskets": 20000,
+    "apriori_top_items": 200,
+    "timing_runs": 1,
+    "notebook_version": "phase2 v3"
+  }
+}
