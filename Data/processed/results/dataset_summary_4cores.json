@@ -1,0 +1,109 @@
+{
+  "platform": "kaggle",
+  "spark_version": "3.5.3",
+  "python_version": "3.13.18",
+  "cores_used": 4,
+  "cores_visible": 4,
+  "driver_memory": "10g",
+  "settings": {
+    "test_fraction": 0.2,
+    "cutoff_ts": 1466837397,
+    "low_history_max": 5,
+    "basket_min_rating": null,
+    "basket_min_size": 2,
+    "basket_max_size": 30,
+    "seed": 42,
+    "hash_buckets": 10000,
+    "sample_fractions": {
+      "1M": 0.04,
+      "5M": 0.2
+    }
+  },
+  "data": {
+    "rows": 25000095,
+    "users": 162541,
+    "movies_rated": 59047,
+    "null_ratings": 0,
+    "min_rating": 0.5,
+    "max_rating": 5.0,
+    "first_date": "1995-01-09",
+    "last_date": "2019-11-21",
+    "rows_after_cleaning": 25000095
+  },
+  "split": {
+    "cutoff_ts": 1466837397,
+    "cutoff_date": "2016-06-25",
+    "train_rows": 20000076,
+    "test_rows": 5000019,
+    "test_users": {
+      "test_users": 31059,
+      "no_history": 24658,
+      "low_history": 53,
+      "everyone_else": 6348
+    },
+    "test_users_by_history_bucket": {
+      "0": 24658,
+      "1-4": 43,
+      "5-9": 48,
+      "10-19": 225,
+      "20+": 6085
+    },
+    "test_rows_unseen_movie": 438046,
+    "fingerprint": {
+      "train": {
+        "rows": 20000076,
+        "checksum": 10001024541427
+      },
+      "test": {
+        "rows": 5000019,
+        "checksum": 2499724246781
+      }
+    }
+  },
+  "baskets": {
+    "all": 1060763,
+    "kept": 484221
+  },
+  "samples": {
+    "1M": {
+      "fraction_of_users": 0.04,
+      "users": 6536,
+      "train_rows": 829448,
+      "test_rows": 213306,
+      "ratings": 1042754,
+      "fingerprint_train": {
+        "rows": 829448,
+        "checksum": 414755904452
+      }
+    },
+    "5M": {
+      "fraction_of_users": 0.2,
+      "users": 32739,
+      "train_rows": 3985702,
+      "test_rows": 1048157,
+      "ratings": 5033859,
+      "fingerprint_train": {
+        "rows": 3985702,
+        "checksum": 1993574991575
+      }
+    },
+    "25M": {
+      "fraction_of_users": 1.0,
+      "users": 162541,
+      "train_rows": 20000076,
+      "test_rows": 5000019,
+      "ratings": 25000095
+    }
+  },
+  "timings_seconds": {
+    "csv_scan_count": 7.54,
+    "write_ratings_parquet": 41.76,
+    "parquet_scan_count": 0.48,
+    "split": 238.74,
+    "write_split_parquet": 16.72,
+    "make_baskets": 16.86,
+    "write_baskets": 11.9,
+    "make_sample_1M": 4.43,
+    "make_sample_5M": 7.31
+  }
+}
